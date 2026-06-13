@@ -1,0 +1,32 @@
+# ===== Pixyz dice runtime state — never commit (user data) =====
+# Pixyz project / checkpoint files (can be huge, hold proprietary models)
+*.pxz
+*.pxz.bak
+
+# Mesh exchange for the trimesh fallback (exports of the user's model)
+fallback/
+*.glb
+*.gltf
+*.obj
+
+# Runtime state written by the campaign / watchdog
+dice_done.txt
+dice_skipped.txt
+dice_poison.txt
+dice_overrides.json
+dice_state.json
+dice_heartbeat.json
+dice_pass_complete.flag
+autorun_request.json
+
+# Logs & reports
+*.log
+*_report.txt
+autoresume_probe.log
+dispatch_stdout.log
+dispatch_stderr.log
+dispatch_report.json
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<module name="DiceAutoResume">
+  <include module="Algo"/>
+  <include module="Core"/>
+  <include module="Geom"/>
+  <include module="IO"/>
+  <function name="diceResume" scriptable="true" guiable="true" scriptFile="dice_autoresume.py" description="Resume dice split campaign. Reads C:/pixyz_dice/autorun_request.json, loads the checkpoint .pxz and runs the campaign script.">
+    <parameters group="Parameters">
+      <parameter name="force" type="Boolean" optional="true" default="True" description="Run even without autorun marker"/>
+    </parameters>
+  </function>
+</module>
